@@ -1,0 +1,188 @@
+category,skill
+Programming,Python
+Programming,Java
+Programming,JavaScript
+Programming,C++
+Programming,C#
+Programming,Go
+Programming,Rust
+Programming,R
+Programming,TypeScript
+Programming,PHP
+Data,SQL
+Data,NoSQL
+Data,MySQL
+Data,PostgreSQL
+Data,MongoDB
+Data,Redis
+Data,Data Analysis
+Data,Data Visualization
+Data,ETL
+Data,Data Warehousing
+ML & AI,Machine Learning
+ML & AI,Deep Learning
+ML & AI,Scikit-learn
+ML & AI,TensorFlow
+ML & AI,PyTorch
+ML & AI,Computer Vision
+ML & AI,NLP
+ML & AI,Recommendation Systems
+ML & AI,Model Deployment
+ML & AI,Feature Engineering
+ML & AI,Model Evaluation
+Backend,FastAPI
+Backend,Django
+Backend,Flask
+Backend,REST APIs
+Backend,GraphQL
+Backend,Microservices
+Backend,API Design
+Backend,Authentication
+Backend,Authorization
+Cloud,AWS
+Cloud,Azure
+Cloud,GCP
+Cloud,Docker
+Cloud,Kubernetes
+Cloud,CI/CD
+Cloud,Terraform
+Cloud,Serverless
+Tools,Git
+Tools,Github
+Tools,Gitlab
+Tools,Jenkins
+Tools,VS Code
+Tools,PyCharm
+Tools,Postman
+Tools,Swagger
+Soft Skills,Communication
+Soft Skills,Teamwork
+Soft Skills,Problem Solving
+Soft Skills,Leadership
+Soft Skills,Time Management
+Soft Skills,Adaptability
+Soft Skills,Critical Thinking
+Soft Skills,Collaboration
+Soft Skills,Mentoring
+Programming,Scala
+Programming,Kotlin
+Programming,Swift
+Programming,Dart
+Programming,Perl
+Programming,Shell Scripting
+Programming,Bash
+Programming,Matlab
+Programming,Julia
+Programming,Assembly
+Programming,Elixir
+Programming,Haskell
+Programming,Clojure
+Programming,F#
+Programming,VB.NET
+
+Data,Data Mining
+Data,Big Data
+Data,Hadoop
+Data,Spark
+Data,Airflow
+Data,Data Modeling
+Data,Data Governance
+Data,Data Quality
+Data,Data Pipelines
+Data,Data Integration
+Data,Metadata Management
+Data,Data Security
+Data,Data Cataloging
+Data,Data Lakes
+Data,Data Marts
+
+ML & AI,LLMs
+ML & AI,Prompt Engineering
+ML & AI,Transformers
+ML & AI,Generative AI
+ML & AI,Reinforcement Learning
+ML & AI,Time Series Forecasting
+ML & AI,Anomaly Detection
+ML & AI,Clustering
+ML & AI,Dimensionality Reduction
+ML & AI,AutoML
+ML & AI,Model Monitoring
+ML & AI,Model Drift Detection
+ML & AI,Model Explainability
+ML & AI,SHAP
+ML & AI,LIME
+
+Backend,Node.js
+Backend,Express.js
+Backend,Spring Boot
+Backend,ASP.NET Core
+Backend,RPC
+Backend,WebSockets
+Backend,Load Balancing
+Backend,Rate Limiting
+Backend,Caching Strategies
+Backend,Session Management
+Backend,API Security
+Backend,OAuth2
+Backend,JWT
+Backend,Service Mesh
+Backend,Event-Driven Architecture
+
+Cloud,CloudFormation
+Cloud,Ansible
+Cloud,Helm
+Cloud,OpenShift
+Cloud,Cloud Monitoring
+Cloud,Cloud Logging
+Cloud,Cloud Networking
+Cloud,Cloud Security
+Cloud,API Gateway
+Cloud,Load Balancers
+Cloud,Cloud Storage
+Cloud,Cloud Databases
+Cloud,Cloud Functions
+Cloud,Cloud Cost Optimization
+Cloud,Distributed Systems
+
+DevOps,CI Pipelines
+DevOps,CD Pipelines
+DevOps,Monitoring
+DevOps,Logging
+DevOps,Prometheus
+DevOps,Grafana
+DevOps,ELK Stack
+DevOps,Splunk
+DevOps,Blue-Green Deployment
+DevOps,Canary Deployment
+DevOps,Infrastructure as Code
+DevOps,Release Management
+DevOps,Version Control
+DevOps,Build Automation
+DevOps,Containerization
+
+Security,Cybersecurity
+Security,Penetration Testing
+Security,Threat Modeling
+Security,Encryption
+Security,Identity Management
+Security,Zero Trust
+Security,Network Security
+Security,Application Security
+Security,Vulnerability Scanning
+Security,Secure Coding Practices
+Security,SSO
+Security,Firewall Management
+Security,SIEM
+Security,Incident Response
+Security,Access Control
+
+Soft Skills,Analytical Thinking
+Soft Skills,Attention to Detail
+Soft Skills,Creativity
+Soft Skills,Decision Making
+Soft Skills,Conflict Resolution
+Soft Skills,Presentation Skills
+Soft Skills,Negotiation
+Soft Skills,Empathy
+Soft Skills,Active Listening
+Soft Skills,Project Management
